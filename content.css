@@ -1,0 +1,158 @@
+/* Icons below are Font Awesome Free (CC BY 4.0) inlined as CSS masks so they work on any site, regardless of its CSP. */
+.ch-i {
+  display: inline-block; flex: none; width: 1em; height: 1em; background: currentColor;
+  -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+  -webkit-mask-position: center; mask-position: center;
+  -webkit-mask-size: contain; mask-size: contain;
+}
+.ch-i-download { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z'/%3E%3C/svg%3E"); }
+.ch-i-check    { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z'/%3E%3C/svg%3E");    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z'/%3E%3C/svg%3E"); }
+.ch-i-xmark    { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z'/%3E%3C/svg%3E");    mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 384 512'%3E%3Cpath d='M55.1 73.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3L147.2 256 9.9 393.4c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L192.5 301.3 329.9 438.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L237.8 256 375.1 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L192.5 210.7 55.1 73.4z'/%3E%3C/svg%3E"); }
+.ch-i-panel    { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M0 96C0 60.7 28.7 32 64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96zm64 64l0 256 128 0 0-256-128 0zm320 0l-128 0 0 256 128 0 0-256z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M0 96C0 60.7 28.7 32 64 32l320 0c35.3 0 64 28.7 64 64l0 320c0 35.3-28.7 64-64 64L64 480c-35.3 0-64-28.7-64-64L0 96zm64 64l0 256 128 0 0-256-128 0zm320 0l-128 0 0 256 128 0 0-256z'/%3E%3C/svg%3E"); }
+
+
+/* ==========================================================================
+   Ember Glass for injected UI. Tokens live on .ch-root (our elements only),
+   so nothing leaks into the host page. Values match ember-glass.css (terracotta accent).
+   ========================================================================== */
+.ch-root {
+  --ch-font: "Plus Jakarta Sans", "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  --ch-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  --text:          light-dark(#221f1b, #ebe6de);
+  --text-2:        light-dark(#4d463c, #c8c2b7);
+  --muted:         light-dark(#71695c, #9e978c);
+  --hover:         light-dark(rgba(60,40,30,.06), rgba(255,255,255,.07));
+  --border-strong: light-dark(#ddd5c7, #3d3a33);
+  --glass:         light-dark(rgba(255,255,255,.78), rgba(26,24,21,.82));
+  --glass-border:  light-dark(rgba(0,0,0,.05), rgba(255,255,255,.06));
+  --ok:            light-dark(#357558, #5cc596);
+  --ok-border:     light-dark(#b7dec7, rgba(92,197,150,.3));
+  --ok-fill:       #357558;
+  --accent-rgb:    217, 119, 87;
+  --accent:        #d97757;
+  --accent-text:   light-dark(#a14f32, #e08a6b);
+  --accent-fill:       #c4512c;
+  --accent-fill-end:   #af4827;
+  --accent-fill-hover: #9c4023;
+  --accent-gradient:       linear-gradient(90deg, var(--accent-fill), var(--accent-fill-end));
+  --accent-gradient-hover: linear-gradient(90deg, var(--accent-fill-end), var(--accent-fill-hover));
+  --on-accent: #fff;
+  --gloss: rgba(255,255,255,.25);
+  --chip-on-fill: rgba(0,0,0,.18);
+  --shadow-md: 0 4px 20px -2px light-dark(rgba(90,70,55,.08), rgba(0,0,0,.5)), 0 2px 6px light-dark(rgba(0,0,0,.02), rgba(0,0,0,.3));
+  --shadow-lg: 0 16px 36px -6px light-dark(rgba(45,30,20,.22), rgba(0,0,0,.65)), 0 4px 12px -2px light-dark(rgba(0,0,0,.06), rgba(0,0,0,.4));
+  --btn-shadow: 0 4px 14px -4px rgba(var(--accent-rgb), .55);
+  --radius: 16px; --radius-btn: 12px; --radius-sm: 10px; --radius-xs: 9px;
+  --ease: cubic-bezier(.16, 1, .3, 1);
+  color-scheme: light dark;
+}
+/* accent presets (same values as ember-glass.css) */
+.ch-root[data-ch-accent="blue"] {
+  --accent-rgb: 74, 127, 212; --accent: #4a7fd4; --accent-text: light-dark(#3464b4, #8fb3f0);
+  --accent-fill: #3a74d0; --accent-fill-end: #2e67c1; --accent-fill-hover: #295cad;
+}
+.ch-root[data-ch-accent="lavender"] {
+  --accent-rgb: 123, 111, 208; --accent: #7b6fd0; --accent-text: light-dark(#6558b8, #b3a9ee);
+  --accent-fill: #7467cd; --accent-fill-end: #6658c8; --accent-fill-hover: #594ac3;
+}
+.ch-root[data-ch-accent="teal"] {
+  --accent-rgb: 39, 143, 134; --accent: #278f86; --accent-text: light-dark(#1e7169, #6fd0c6);
+  --accent-fill: #24837b; --accent-fill-end: #20756d; --accent-fill-hover: #1c6861;
+}
+.ch-root[data-ch-theme="light"] { color-scheme: light; }
+.ch-root[data-ch-theme="dark"]  { color-scheme: dark; }
+
+/* ---------- button on each code block (glass) ---------- */
+.ch-btn {
+  all: unset;
+  box-sizing: border-box;
+  position: absolute; right: 10px; bottom: 10px; z-index: 2147483000;
+  display: inline-flex; align-items: center; justify-content: center;
+  height: 28px; min-width: 28px; padding: 0 8px;
+  border-radius: var(--radius-sm);
+  background: var(--glass); color: var(--text-2);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-md);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  font: 700 11.5px/1 var(--ch-font); letter-spacing: -0.005em;
+  cursor: pointer; opacity: .9;
+  transition: opacity .15s var(--ease), transform .15s var(--ease), background .15s, color .15s, border-color .15s;
+  will-change: opacity;
+  color-scheme: light dark;
+}
+.ch-btn:hover, .ch-btn:focus-visible, .ch-btn.ch-done { opacity: 1; }
+.ch-btn:hover { background: var(--accent-gradient); color: var(--on-accent); border-color: transparent; box-shadow: var(--btn-shadow), inset 0 1px 1px var(--gloss); transform: translateY(-1px); }
+.ch-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ch-btn:active { transform: scale(.98); }
+.ch-btn::before {
+  content: ""; width: 13px; height: 13px; flex: none; background: currentColor;
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z'/%3E%3C/svg%3E") center / contain no-repeat; mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M256 32c0-17.7-14.3-32-32-32s-32 14.3-32 32l0 210.7-41.4-41.4c-12.5-12.5-32.8-12.5-45.3 0s-12.5 32.8 0 45.3l96 96c12.5 12.5 32.8 12.5 45.3 0l96-96c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0L256 242.7 256 32zM64 320c-35.3 0-64 28.7-64 64l0 32c0 35.3 28.7 64 64 64l320 0c35.3 0 64-28.7 64-64l0-32c0-35.3-28.7-64-64-64l-46.9 0-56.6 56.6c-31.2 31.2-81.9 31.2-113.1 0L110.9 320 64 320zm304 56a24 24 0 1 1 0 48 24 24 0 1 1 0-48z'/%3E%3C/svg%3E") center / contain no-repeat;
+}
+.ch-btn.ch-done, .ch-btn.ch-done:hover { background: var(--ok-fill); color: var(--on-accent); border-color: transparent; box-shadow: none; }
+.ch-btn.ch-done::before { -webkit-mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z'/%3E%3C/svg%3E"); mask-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 448 512'%3E%3Cpath d='M434.8 70.1c14.3 10.4 17.5 30.4 7.1 44.7l-256 352c-5.5 7.6-14 12.3-23.4 13.1s-18.5-2.7-25.1-9.3l-128-128c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l101.5 101.5 234-321.7c10.4-14.3 30.4-17.5 44.7-7.1z'/%3E%3C/svg%3E"); }
+.ch-btn::after {
+  content: attr(data-label);
+  max-width: 0; opacity: 0; margin-left: 0;
+  overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+  transition: max-width .25s var(--ease), opacity .2s ease, margin-left .25s var(--ease);
+}
+.ch-btn:hover::after, .ch-btn:focus-visible::after, .ch-btn.ch-done::after { max-width: 240px; opacity: 1; margin-left: 7px; }
+
+/* ---------- floating Harvest bar (glass) ---------- */
+.ch-pill {
+  position: fixed; right: 18px; bottom: 18px; z-index: 2147483001;
+  display: flex; align-items: center; gap: 2px;
+  padding: 4px; border-radius: var(--radius);
+  background: var(--glass); color: var(--text);
+  border: 1px solid var(--glass-border);
+  box-shadow: var(--shadow-lg);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  font: 700 12px/1 var(--ch-font); letter-spacing: -0.005em;
+  animation: ch-enter .25s var(--ease);
+}
+.ch-pill button { all: unset; cursor: pointer; box-sizing: border-box; }
+.ch-pill button:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
+.ch-pill .ch-pill-main {
+  display: inline-flex; align-items: center; gap: 8px; height: 34px; padding: 0 8px 0 12px;
+  border-radius: var(--radius-btn); font-size: 12px;
+  background: var(--accent-gradient); color: var(--on-accent);
+  box-shadow: var(--btn-shadow), inset 0 1px 1px var(--gloss);
+  transition: background .15s, transform .15s var(--ease);
+}
+.ch-pill .ch-pill-main:hover { background: var(--accent-gradient-hover); }
+.ch-pill .ch-pill-main:active { transform: scale(.98); }
+.ch-pill .ch-pill-main .ch-i { font-size: 13px; }
+.ch-pill .ch-pill-badge { min-width: 20px; padding: 3px 6px; border-radius: 999px; background: var(--chip-on-fill); color: var(--on-accent); font: 500 11px/1 var(--ch-mono); font-variant-numeric: tabular-nums; text-align: center; }
+.ch-pill .ch-pill-side, .ch-pill .ch-pill-x {
+  width: 30px; height: 30px; display: inline-flex !important; align-items: center; justify-content: center;
+  border-radius: var(--radius-xs); font-size: 13px; color: var(--muted);
+  transition: background .15s, color .15s;
+}
+.ch-pill-side:hover, .ch-pill-x:hover { background: var(--hover); color: var(--text); }
+.ch-pill-badge.ch-bump { animation: ch-bump .3s var(--ease); }
+@keyframes ch-bump { 40% { transform: scale(1.25); } }
+@keyframes ch-enter { from { opacity: 0; transform: translateY(6px) scale(.98); } to { opacity: 1; transform: none; } }
+
+/* ---------- toast (glass) ---------- */
+.ch-toast {
+  position: fixed; left: 50%; bottom: 30px; z-index: 2147483002;
+  display: flex; align-items: center; gap: 8px;
+  transform: translateX(-50%) translateY(6px);
+  padding: 10px 12px; border-radius: var(--radius);
+  background: var(--glass); color: var(--text);
+  border: 1px solid var(--ok-border);
+  box-shadow: var(--shadow-lg);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+  font: 600 12.5px/1.2 var(--ch-font); letter-spacing: -0.005em;
+  opacity: 0; visibility: hidden; pointer-events: none;
+  transition: opacity .15s ease, transform .25s var(--ease), visibility 0s linear .25s;
+}
+.ch-toast .ch-i { color: var(--ok); }
+.ch-toast.ch-show { opacity: 1; visibility: visible; transform: translateX(-50%); transition: opacity .15s ease, transform .25s var(--ease), visibility 0s; }
+
+/* highlight when the side panel locates a block (the host element is not ours, so it carries its own token) */
+.ch-flash { --ch-flash: #d97757; outline: 2px solid var(--ch-flash) !important; outline-offset: 4px; border-radius: 12px; }
+
+@media (prefers-reduced-motion: reduce) {
+  .ch-btn, .ch-btn::after, .ch-toast, .ch-pill, .ch-pill * { transition: none !important; animation: none !important; }
+}

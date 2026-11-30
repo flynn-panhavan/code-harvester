@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en" data-accent="terracotta">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Code Harvester</title>
+  <link rel="stylesheet" href="../vendor/fonts/fonts.css">
+  <link rel="stylesheet" href="../vendor/icons/icons.css">
+  <link rel="stylesheet" href="../vendor/ember-glass.css">
+  <link rel="stylesheet" href="sidepanel.css">
+</head>
+<body>
+<div class="app">
+
+  <header class="sg-glass sg-bar top">
+    <div class="brand">
+      <span class="sg-logo" aria-hidden="true"><i class="fa-solid fa-download"></i></span>
+      <div class="titles">
+        <h1 class="sg-h2">Code Harvester</h1>
+        <p id="site" class="sub sg-desc"><span class="sg-badge ok live" id="live" hidden>Live</span><span id="siteText">Scanning…</span></p>
+      </div>
+    </div>
+    <div class="hdr-actions">
+      <button type="button" id="rescan" class="sg-icon-btn" title="Rescan page" aria-label="Rescan page"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i></button>
+      <button type="button" id="settingsBtn" class="sg-icon-btn" title="Settings" aria-label="Settings" aria-pressed="false"><i class="fa-solid fa-gear" aria-hidden="true"></i></button>
+    </div>
+  </header>
+
+  <section id="listView" class="view" aria-label="Code blocks">
+    <div class="toolbar">
+      <div class="sg-field searchbar">
+        <i class="sg-field-icon fa-solid fa-magnifying-glass" aria-hidden="true"></i>
+        <input id="search" class="sg-input" type="search" placeholder="Filter files" spellcheck="false" autocomplete="off" aria-label="Filter by file name or language">
+        <kbd class="slash" aria-hidden="true">/</kbd>
+        <button type="button" id="clearSearch" class="sg-icon-btn sg-field-btn" hidden title="Clear filter" aria-label="Clear filter"><i class="fa-solid fa-xmark" aria-hidden="true"></i></button>
+      </div>
+      <div class="stats" id="stats" aria-live="polite"></div>
+      <div class="selectbar" id="selectBar">
+        <label class="chk"><input type="checkbox" id="all" class="cb"><span id="selCount">Select all</span></label>
+        <label class="latest" title="When the AI rewrites the same file several times, keep only the newest version">
+          <i class="fa-solid fa-code-compare" aria-hidden="true"></i><span>Latest only</span>
+          <span class="sg-switch"><input type="checkbox" id="latestToggle"><i></i></span>
+        </label>
+      </div>
+    </div>
+
+    <div id="skeleton" class="skeleton" aria-hidden="true">
+      <div class="sk sg-skel loading"></div><div class="sk sg-skel loading"></div><div class="sk sg-skel loading"></div>
+    </div>
+
+    <main id="list" hidden></main>
+    <p id="noMatch" class="no-match" hidden>No files match your filter.</p>
+
+    <div id="empty" class="empty" hidden>
+      <div class="empty-ico"><i id="emptyIco" class="fa-solid fa-code" aria-hidden="true"></i></div>
+      <h2 id="emptyTitle" class="sg-h2">No code found</h2>
+      <p id="emptyMsg"></p>
+      <button type="button" id="emptyRescan" class="sg-btn sm"><i class="fa-solid fa-arrows-rotate" aria-hidden="true"></i> Rescan page</button>
+    </div>
+  </section>
+
+  <section id="settingsView" class="view" hidden aria-label="Settings">
+    <button type="button" id="backBtn" class="sg-btn ghost sm back"><i class="fa-solid fa-arrow-left" aria-hidden="true"></i> Back to files</button>
+
+    <div class="sg-group">
+      <header><i class="fa-solid fa-window-restore" aria-hidden="true"></i> On the page</header>
+      <label class="sg-row"><div class="row-text"><b>Download button on code blocks</b><small>Shows the detected file name on every block</small></div><span class="sg-switch"><input type="checkbox" id="showButtons"><i></i></span></label>
+      <label class="sg-row"><div class="row-text"><b>Floating “Harvest” button</b><small>One-click download for the whole page</small></div><span class="sg-switch"><input type="checkbox" id="showPill"><i></i></span></label>
+    </div>
+
+    <div class="sg-group">
+      <header><i class="fa-solid fa-file-export" aria-hidden="true"></i> Output</header>
+      <label class="sg-row"><div class="row-text"><b>Latest versions only</b><small>Skip older copies of a file that was rewritten</small></div><span class="sg-switch"><input type="checkbox" id="latestOnly"><i></i></span></label>
+      <label class="sg-row"><div class="row-text"><b>Remove file-name comment</b><small>Drops a first line like <code>// app.js</code> from saved code</small></div><span class="sg-switch"><input type="checkbox" id="stripComment"><i></i></span></label>
+      <label class="sg-row"><div class="row-text"><b>Wrap ZIP in a folder</b><small>Extracts into one tidy project folder</small></div><span class="sg-switch"><input type="checkbox" id="wrapFolder"><i></i></span></label>
+      <label class="sg-row"><div class="row-text"><b>ZIP and folder name</b></div><input type="text" id="zipName" class="sg-input zip-input" spellcheck="false" autocomplete="off" placeholder="code-harvester"></label>
+    </div>
+
+    <div class="sg-group">
+      <header><i class="fa-solid fa-palette" aria-hidden="true"></i> Appearance</header>
+      <div class="sg-row">
+        <div class="row-text"><b>Accent color</b><small>Used for switches, buttons and highlights</small></div>
+        <div class="swatches" id="accentSeg" role="radiogroup" aria-label="Accent color">
+          <button type="button" class="sw" role="radio" data-accent="terracotta" title="Terracotta" aria-label="Terracotta"><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          <button type="button" class="sw" role="radio" data-accent="blue" title="Blue" aria-label="Blue"><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          <button type="button" class="sw" role="radio" data-accent="lavender" title="Lavender" aria-label="Lavender"><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+          <button type="button" class="sw" role="radio" data-accent="teal" title="Teal" aria-label="Teal"><i class="fa-solid fa-check" aria-hidden="true"></i></button>
+        </div>
+      </div>
+      <div class="sg-row">
+        <div class="sg-glide" id="themeSeg" role="radiogroup" aria-label="Theme" style="--n:3;--i:0">
+          <button type="button" role="radio" data-theme="auto"><i class="fa-solid fa-circle-half-stroke" aria-hidden="true"></i> Auto</button>
+          <button type="button" role="radio" data-theme="light"><i class="fa-solid fa-sun" aria-hidden="true"></i> Light</button>
+          <button type="button" role="radio" data-theme="dark"><i class="fa-solid fa-moon" aria-hidden="true"></i> Dark</button>
+        </div>
+      </div>
+    </div>
+
+    <div class="sg-group">
+      <header><i class="fa-solid fa-keyboard" aria-hidden="true"></i> Shortcuts</header>
+      <div class="sg-row"><span>Download all code on page</span><span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>D</kbd></span></div>
+      <div class="sg-row"><span>Open this panel</span><span class="keys"><kbd>Alt</kbd><kbd>Shift</kbd><kbd>H</kbd></span></div>
+      <div class="sg-row"><span>Focus the filter</span><span class="keys"><kbd>/</kbd></span></div>
+      <div class="sg-row"><button type="button" id="shortcutsBtn" class="sg-btn sm"><i class="fa-solid fa-sliders" aria-hidden="true"></i> Customize shortcuts</button></div>
+    </div>
+
+    <p class="sg-desc credit"><i class="fa-solid fa-circle-info" aria-hidden="true"></i> Icons by <b>Font Awesome Free</b> (CC BY 4.0). Everything runs locally in your browser.</p>
+  </section>
+
+  <footer class="sg-glass bar" id="actionBar" hidden>
+    <button type="button" id="dlFiles" class="sg-btn" title="Download each selected file separately"><i class="fa-solid fa-file-arrow-down" aria-hidden="true"></i><span id="filesLabel">Save as files</span></button>
+    <button type="button" id="dlZip" class="sg-dlbtn" data-state="idle">
+      <span class="sg-dlbtn-sheen" aria-hidden="true"></span>
+      <span class="sg-dlbtn-ico" aria-hidden="true"><span class="ico-arrow"><i class="arr fa-solid fa-download"></i></span><i class="ico-check fa-solid fa-check"></i></span>
+      <span class="sg-dlbtn-label" id="zipLabel">Download ZIP</span>
+      <span class="sg-dlbtn-chip sg-mono" id="zipChip"></span>
+    </button>
+  </footer>
+
+  <div id="toast" class="sg-glass sg-toast ok toast" role="status" aria-live="polite"><i class="fa-solid fa-circle-check" aria-hidden="true"></i><span></span></div>
+</div>
+<script src="../lib/zip.js"></script>
+<script src="../vendor/ember-glass.js"></script>
+<script src="sidepanel.js"></script>
+</body>
+</html>

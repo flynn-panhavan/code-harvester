@@ -1,0 +1,6 @@
+/* Ember Glass fonts, offline only.
+   These rules use the fonts only if they are already installed on this computer, so the extension makes no network request.
+   To always get the exact look, download Plus Jakarta Sans and JetBrains Mono (SIL OFL 1.1) as .woff2 files,
+   put them in this folder, and add  url(plus-jakarta-sans.woff2) format("woff2")  to the matching src lines below. */
+@font-face { font-family: "Plus Jakarta Sans"; font-weight: 400 800; font-display: swap; src: local("Plus Jakarta Sans"), local("PlusJakartaSans"); }
+@font-face { font-family: "JetBrains Mono";    font-weight: 400 700; font-display: swap; src: local("JetBrains Mono"), local("JetBrainsMono-Regular"); }

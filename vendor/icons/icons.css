@@ -1,0 +1,61 @@
+/* Font Awesome Free 7 (Icons: CC BY 4.0, Fonts: SIL OFL 1.1) — subset to the glyphs this extension uses. */
+@font-face{font-family:"CH Icons Solid";font-style:normal;font-weight:900;font-display:block;src:url(icons-solid.woff) format("woff")}
+@font-face{font-family:"CH Icons Brands";font-style:normal;font-weight:400;font-display:block;src:url(icons-brands.woff) format("woff")}
+.fa-solid,.fa-brands{display:inline-block;font-style:normal;font-variant:normal;line-height:1;text-rendering:auto;-webkit-font-smoothing:antialiased;-moz-osx-font-smoothing:grayscale}
+.fa-solid{font-family:"CH Icons Solid";font-weight:900}
+.fa-brands{font-family:"CH Icons Brands";font-weight:400}
+.fa-solid::before,.fa-brands::before{content:var(--fa)}
+.fa-download{--fa:"\f019"}
+.fa-arrows-rotate{--fa:"\f021"}
+.fa-gear{--fa:"\f013"}
+.fa-magnifying-glass{--fa:"\f002"}
+.fa-xmark{--fa:"\f00d"}
+.fa-code-compare{--fa:"\e13a"}
+.fa-code{--fa:"\f121"}
+.fa-arrow-left{--fa:"\f060"}
+.fa-window-restore{--fa:"\f2d2"}
+.fa-file-export{--fa:"\f56e"}
+.fa-palette{--fa:"\f53f"}
+.fa-circle-half-stroke{--fa:"\f042"}
+.fa-sun{--fa:"\f185"}
+.fa-moon{--fa:"\f186"}
+.fa-keyboard{--fa:"\f11c"}
+.fa-sliders{--fa:"\f1de"}
+.fa-circle-info{--fa:"\f05a"}
+.fa-file-arrow-down{--fa:"\f56d"}
+.fa-file-zipper{--fa:"\f1c6"}
+.fa-circle-check{--fa:"\f058"}
+.fa-layer-group{--fa:"\f5fd"}
+.fa-file-lines{--fa:"\f15c"}
+.fa-chevron-up{--fa:"\f077"}
+.fa-chevron-down{--fa:"\f078"}
+.fa-crosshairs{--fa:"\f05b"}
+.fa-copy{--fa:"\f0c5"}
+.fa-check{--fa:"\f00c"}
+.fa-clock-rotate-left{--fa:"\f1da"}
+.fa-wand-magic-sparkles{--fa:"\e2ca"}
+.fa-ban{--fa:"\f05e"}
+.fa-terminal{--fa:"\f120"}
+.fa-database{--fa:"\f1c0"}
+.fa-file-code{--fa:"\f1c9"}
+.fa-inbox{--fa:"\f01c"}
+.fa-triangle-exclamation{--fa:"\f071"}
+.fa-eye{--fa:"\f06e"}
+.fa-eye-slash{--fa:"\f070"}
+.fa-circle-notch{--fa:"\f1ce"}
+.fa-js{--fa:"\f3b8"}
+.fa-react{--fa:"\f41b"}
+.fa-typescript{--fa:"\e840"}
+.fa-html5{--fa:"\f13b"}
+.fa-css3-alt{--fa:"\f38b"}
+.fa-sass{--fa:"\f41e"}
+.fa-less{--fa:"\f41d"}
+.fa-python{--fa:"\f3e2"}
+.fa-java{--fa:"\f4e4"}
+.fa-php{--fa:"\f457"}
+.fa-rust{--fa:"\e07a"}
+.fa-golang{--fa:"\e40f"}
+.fa-vuejs{--fa:"\f41f"}
+.fa-swift{--fa:"\f8e1"}
+.fa-markdown{--fa:"\f60f"}
+.fa-docker{--fa:"\f395"}
